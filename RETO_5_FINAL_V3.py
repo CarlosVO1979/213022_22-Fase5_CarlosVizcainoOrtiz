@@ -1,4 +1,10 @@
 # ==============================================================
+# Alumno: Carlos Roberto Vizcaino Ortiz
+# Programa: Ingenieria Electronica UNAD - ZCAR
+# Codigo: Propia Autoria
+# ==============================================================
+
+# ==============================================================
 # Nombre del programa: Control de Horarios y Cálculo de Horas Semanales
 # Descripción: Este programa permite registrar el turno, hora de entrada
 #              y salida de cada trabajador. Calcula las horas diarias y
